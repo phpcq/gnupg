@@ -6,6 +6,7 @@ namespace Phpcq\GnuPG\Test\stubs;
 
 /**
  * phpcs:disable Squiz.Classes.ValidClassName.NotCamelCaps
+ * phpcs:disable Squiz.Classes.ValidClassName.NotPascalCase
  * @SuppressWarnings(PHPMD.CamelCaseClassName)
  */
 class gnupg
